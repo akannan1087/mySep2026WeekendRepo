@@ -1,5 +1,5 @@
 <html>
 <body>
-<h2> we are integrating various tools in CICD process..We are integrating with Nexus and Slack!!!</h2>
+<h2> we are implementing Scripted Pipeline using Jenkins!!!</h2>
 </body>
 </html>
