@@ -1,7 +1,6 @@
 pipeline {
-    agent {
-        label "Java-Agent"
-    }
+    agent any
+    
       tools {
         maven 'Maven3'
       }
