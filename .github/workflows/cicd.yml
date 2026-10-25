@@ -16,7 +16,7 @@ jobs:
       - name: Build with Maven
         run: mvn clean install -f MyWebApp/pom.xml
       - name: Deploy to Tomcat
-        run:
+        run: |
           curl -v -u ${{ secrets.TOMCAT_USER }}:${{ secrets.TOMCAT_PASSWORD }} \
           -T MyWebApp/target/MyWebApp.war \
           "http://${{ secrets.MY_TOMCAT_HOST }}/manager/text/deploy?path=/MyWebApp&update=true"
