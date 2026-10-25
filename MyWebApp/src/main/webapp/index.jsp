@@ -4,6 +4,6 @@
         <title>Some relevant title</title>
     </head>
 <body>
-<h2> we are learning how to create Quality Gates in SonarQube and Enforce in CICD Pipeline!!!</h2>
+<h2> we are implementing GitHub Actions Workflow/Pipeline to Automate Build and Deployment of Java WebApp!!!</h2>
 </body>
 </html>
