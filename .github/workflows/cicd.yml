@@ -20,3 +20,10 @@ jobs:
           curl -v -u ${{ secrets.TOMCAT_USER }}:${{ secrets.TOMCAT_PASSWORD }} \
           -T MyWebApp/target/MyWebApp.war \
           "http://${{ secrets.MY_TOMCAT_HOST }}/manager/text/deploy?path=/MyWebApp&update=true"
+      - name: SonarQube Scan with Quality Gate
+        run: |
+          mvn -f MyWebApp/pom.xml sonar:sonar \
+            -Dsonar.projectKey=MyWebApp \
+            -Dsonar.projectName=MyWebApp \
+            -Dsonar.host.url=${{ secrets.SONAR_HOST_URL }} \
+            -Dsonar.token=${{ secrets.SONAR_TOKEN }} \
