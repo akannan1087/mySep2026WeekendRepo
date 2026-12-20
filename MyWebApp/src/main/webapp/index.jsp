@@ -4,6 +4,6 @@
   <title>Some relevant title</title>
 </head>
 <body>
-<h2> we are implementing GitHub Actions Workflow/Pipeline and we have added Sonar and Slack Integration with Quality Gate enforced!!!</h2>
+<h2> we are containering MyWebApp and Deploying docker container into EKS cluster!!!</h2>
 </body>
 </html>
